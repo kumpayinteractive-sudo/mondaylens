@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Pricing | MondayLens')
+@section('title', 'MondayLens Pricing: Weekly Competitor Reports from $200 a Month')
 @section('meta_description', 'MondayLens pricing: from $200 a month, flat monthly, no contract, no seats, no sales call. Free sample report first.')
 @section('canonical', 'https://mondaylens.cv/pricing/')
 
@@ -39,6 +39,7 @@
   "offers": {
     "@type": "Offer",
     "priceCurrency": "USD",
+    "price": "200",
     "priceSpecification": {
       "@type": "PriceSpecification",
       "minPrice": 200,

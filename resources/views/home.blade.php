@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'MondayLens | One Short Weekly Competitor Report by Email')
-@section('meta_description', 'MondayLens sends bootstrapped B2B SaaS founders one short weekly competitor report: what changed, why it matters, and 1 to 3 actions to take. 3 to 5 competitors per client. No dashboard. No sales call.')
+@section('meta_description', 'MondayLens sends bootstrapped B2B SaaS founders one short weekly competitor report: what changed, why it matters, and 1 to 3 actions to take.')
 @section('canonical', 'https://mondaylens.cv/')
 
 @section('jsonld')
@@ -33,6 +33,7 @@
   "offers": {
     "@type": "Offer",
     "priceCurrency": "USD",
+    "price": "200",
     "priceSpecification": {
       "@type": "PriceSpecification",
       "minPrice": 200,

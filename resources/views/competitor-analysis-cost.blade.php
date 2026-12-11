@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'How Much Does Competitor Analysis Cost? | MondayLens')
-@section('meta_description', 'Competitor analysis costs from $200 a month with MondayLens. Enterprise platforms cost about $30,000 a year, and monitoring tools cost $29 to $209 a month. See the full breakdown.')
+@section('meta_description', 'Competitor analysis costs from $200 a month with MondayLens. Enterprise platforms cost about $30,000 a year. See the full breakdown.')
 @section('canonical', 'https://mondaylens.cv/competitor-analysis-cost/')
 
 @section('jsonld')

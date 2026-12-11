@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Privacy Policy | MondayLens')
+@section('title', 'MondayLens Privacy Policy: What We Collect and Why')
 @section('meta_description', 'MondayLens privacy policy, in plain words: what we collect, how we use it, and how to ask for deletion.')
 @section('canonical', 'https://mondaylens.cv/privacy-policy/')
 

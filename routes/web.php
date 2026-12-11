@@ -20,6 +20,16 @@ Route::view('/pricing', 'pricing')->name('pricing');
 Route::view('/faq', 'faq')->name('faq');
 Route::view('/alternatives', 'alternatives')->name('alternatives');
 Route::view('/privacy-policy', 'privacy-policy')->name('privacy');
+Route::view('/contact', 'contact')->name('contact');
+Route::view('/about', 'about')->name('about');
+
+Route::get('/favicon.ico', function () {
+    $svg = <<<'SVG'
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="14" cy="14" r="9" fill="none" stroke="#2383E2" stroke-width="3"/><line x1="21" y1="21" x2="28" y2="28" stroke="#175A9C" stroke-width="3" stroke-linecap="round"/></svg>
+SVG;
+
+    return response($svg, 200)->header('Content-Type', 'image/svg+xml');
+})->name('favicon');
 
 Route::get('/sitemap.xml', function () {
     $urls = [
@@ -33,6 +43,8 @@ Route::get('/sitemap.xml', function () {
         ['loc' => 'https://mondaylens.cv/faq/', 'changefreq' => 'monthly', 'priority' => '0.7'],
         ['loc' => 'https://mondaylens.cv/alternatives/', 'changefreq' => 'monthly', 'priority' => '0.7'],
         ['loc' => 'https://mondaylens.cv/privacy-policy/', 'changefreq' => 'yearly', 'priority' => '0.3'],
+        ['loc' => 'https://mondaylens.cv/contact/', 'changefreq' => 'monthly', 'priority' => '0.7'],
+        ['loc' => 'https://mondaylens.cv/about/', 'changefreq' => 'monthly', 'priority' => '0.6'],
     ];
 
     $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
@@ -41,6 +53,7 @@ Route::get('/sitemap.xml', function () {
     foreach ($urls as $u) {
         $xml .= "  <url>\n";
         $xml .= "    <loc>{$u['loc']}</loc>\n";
+        $xml .= "    <lastmod>2026-12-11</lastmod>\n";
         $xml .= "    <changefreq>{$u['changefreq']}</changefreq>\n";
         $xml .= "    <priority>{$u['priority']}</priority>\n";
         $xml .= "  </url>\n";
@@ -76,6 +89,8 @@ Route::get('/llms.txt', function () {
 - https://mondaylens.cv/faq/ - Frequently asked questions about the MondayLens weekly report.
 - https://mondaylens.cv/alternatives/ - How MondayLens compares to Crayon, Klue, ScoutRival, and MyIntelBrief.
 - https://mondaylens.cv/privacy-policy/ - MondayLens privacy policy, in plain words.
+- https://mondaylens.cv/contact/ - Contact MondayLens by email: hello@mondaylens.cv.
+- https://mondaylens.cv/about/ - About MondayLens: one short weekly competitor report by email for B2B SaaS founders.
 
 ## Contact
 

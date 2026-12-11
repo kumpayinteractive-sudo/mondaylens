@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Sample Weekly Competitor Report | MondayLens')
-@section('meta_description', 'A sample MondayLens weekly report for a fictional forms tool, Acme Forms, watched against Typeform and Google Forms. See the exact format before you order a free sample.')
+@section('meta_description', 'A sample MondayLens weekly report for a fictional forms tool, watched against Typeform and Google Forms. See the format first.')
 @section('canonical', 'https://mondaylens.cv/sample-report/')
 
 @section('jsonld')

@@ -19,6 +19,9 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="@yield('canonical', 'https://mondaylens.cv/')">
     <meta property="og:site_name" content="MondayLens">
+    <meta property="og:image" content="https://mondaylens.cv/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://mondaylens.cv/og-image.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -62,6 +65,8 @@
             <a href="/sample-report/">Sample</a>
             <a href="/pricing/">Pricing</a>
             <a href="/faq/">FAQ</a>
+            <a href="/about/">About</a>
+            <a href="/contact/">Contact</a>
             <a class="btn btn-sm" href="/sample-report/">Free sample report</a>
         </nav>
     </div>

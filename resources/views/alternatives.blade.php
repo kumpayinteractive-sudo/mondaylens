@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'MondayLens Alternatives: Crayon, Klue, ScoutRival, MyIntelBrief | MondayLens')
-@section('meta_description', 'How MondayLens compares to Crayon, Klue, ScoutRival, and MyIntelBrief: price, how you buy, onboarding, and what you get. An honest comparison for small businesses.')
+@section('title', 'MondayLens vs Crayon, Klue, ScoutRival and MyIntelBrief')
+@section('meta_description', 'How MondayLens compares to Crayon, Klue, ScoutRival, and MyIntelBrief on price, onboarding, and what you get.')
 @section('canonical', 'https://mondaylens.cv/alternatives/')
 
 @section('jsonld')

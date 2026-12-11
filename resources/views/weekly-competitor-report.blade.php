@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Weekly Competitor Report | MondayLens')
-@section('meta_description', 'A weekly competitor report is a short, done-for-you summary of what your rivals changed, why it matters, and what to do. MondayLens writes one every Monday, from $200 a month.')
+@section('meta_description', 'A weekly competitor report is a short, done-for-you summary of what your rivals changed, why it matters, and what to do next.')
 @section('canonical', 'https://mondaylens.cv/weekly-competitor-report/')
 
 @section('jsonld')

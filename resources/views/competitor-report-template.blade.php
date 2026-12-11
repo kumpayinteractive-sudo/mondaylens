@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Free Competitor Report Template | MondayLens')
-@section('meta_description', 'A free competitor report template: the exact structure MondayLens uses for its weekly report. Copy it and run your own weekly report, or let us fill it in for you.')
+@section('meta_description', 'A free competitor report template: the exact structure MondayLens uses for its weekly report. Copy it and run your own.')
 @section('canonical', 'https://mondaylens.cv/competitor-report-template/')
 
 @section('jsonld')

@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Competitor Analysis Services | MondayLens')
-@section('meta_description', 'Competitor analysis services are done-for-you services that watch your rivals and report what changed. MondayLens does it as a weekly report by email, from $200 a month.')
+@section('meta_description', 'Done-for-you competitor analysis services: MondayLens watches your rivals and reports what changed, every Monday by email.')
 @section('canonical', 'https://mondaylens.cv/competitor-analysis-services/')
 
 @section('jsonld')

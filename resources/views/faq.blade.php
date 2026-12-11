@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'FAQ | MondayLens')
-@section('meta_description', 'Frequently asked questions about the MondayLens weekly competitor report: what it covers, how many competitors, AI visibility, dashboard, onboarding, cost, and cancellation.')
+@section('title', 'MondayLens FAQ: Weekly Competitor Report Questions Answered')
+@section('meta_description', 'Frequently asked questions about the MondayLens weekly competitor report: coverage, competitors, cost, and cancellation.')
 @section('canonical', 'https://mondaylens.cv/faq/')
 
 @section('jsonld')
@@ -117,6 +117,70 @@
         "@type": "Answer",
         "text": "Email us. You keep receiving reports until the end of the month you paid for. There is no contract, no fee, and no cancellation call."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is MondayLens for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MondayLens is built for bootstrapped and seed-stage B2B SaaS founders with small teams. The report works for any business whose competitors are online, but it is priced and written for small teams, not enterprise companies."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the report delivered, and can I share it with my team?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The report arrives by email every Monday, one page, ready to read. There is no portal and nothing to log in to. Forward the email to anyone on your team."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have any certifications or credentials?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. MondayLens holds no certifications. The honest check is the free sample: we write one real report for your business first, so you can judge the work yourself before you pay."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you check accuracy, and what if something is wrong?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A person reviews every report before it is sent, with AI checks on top. Nothing is fully automated. The free sample lets you judge accuracy yourself. If you spot an error, email us and we correct it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have testimonials or case studies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. MondayLens is new and has no public testimonials or case studies. The free sample report is the way to judge it: one real report for your business, before you pay anything."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a service guarantee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No formal guarantee. There is no contract, you can cancel anytime, and your first real report is free. If the sample does not help you, do not buy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there annual plans or volume discounts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No annual plans or volume discounts yet. The price is flat, from $200 a month, with no contract. Cancel anytime."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I resell MondayLens reports to my clients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. There is no white-label or reseller program. Agencies can subscribe for their own business like any client. If you run an agency, email us and we will talk about it."
+      }
     }
   ]
 }
@@ -175,6 +239,38 @@
         <div class="faq-item">
             <h3>How do I cancel?</h3>
             <p>Email us. You keep receiving reports until the end of the month you paid for. There is no contract, no fee, and no cancellation call.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Who is MondayLens for?</h3>
+            <p>MondayLens is built for bootstrapped and seed-stage B2B SaaS founders with small teams. The report works for any business whose competitors are online, but it is priced and written for small teams, not enterprise companies.</p>
+        </div>
+        <div class="faq-item">
+            <h3>How is the report delivered, and can I share it with my team?</h3>
+            <p>The report arrives by email every Monday, one page, ready to read. There is no portal and nothing to log in to. Forward the email to anyone on your team.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Do you have any certifications or credentials?</h3>
+            <p>No. MondayLens holds no certifications. The honest check is the free sample: we write one real report for your business first, so you can judge the work yourself before you pay.</p>
+        </div>
+        <div class="faq-item">
+            <h3>How do you check accuracy, and what if something is wrong?</h3>
+            <p>A person reviews every report before it is sent, with AI checks on top. Nothing is fully automated. The free sample lets you judge accuracy yourself. If you spot an error, email us and we correct it.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Do you have testimonials or case studies?</h3>
+            <p>Not yet. MondayLens is new and has no public testimonials or case studies. The free sample report is the way to judge it: one real report for your business, before you pay anything.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Is there a service guarantee?</h3>
+            <p>No formal guarantee. There is no contract, you can cancel anytime, and your first real report is free. If the sample does not help you, do not buy.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Are there annual plans or volume discounts?</h3>
+            <p>No annual plans or volume discounts yet. The price is flat, from $200 a month, with no contract. Cancel anytime.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Can I resell MondayLens reports to my clients?</h3>
+            <p>Not yet. There is no white-label or reseller program. Agencies can subscribe for their own business like any client. If you run an agency, email us and we will talk about it.</p>
         </div>
     </section>
 
