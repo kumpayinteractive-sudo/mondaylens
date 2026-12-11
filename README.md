@@ -4,7 +4,7 @@ One short weekly competitor report by email, for bootstrapped B2B SaaS founders.
 
 MondayLens sends you one report every Monday: what your 3 to 5 competitors changed, why it matters, and 1 to 3 actions to take. No dashboard. No sales call. Free sample report first.
 
-- Website: https://mondaylens.cv
+- Website: https://mondaylens.com
 - Stack: Laravel 11 (PHP 8.2+), Blade pages only. No database, no auth, no admin panel.
 
 ## Pages
@@ -49,4 +49,4 @@ Every page carries JSON-LD in the layout (Organization + WebSite) plus a per-pag
 
 ## Deploy
 
-Point `mondaylens.cv` DNS at the server, set `APP_URL=https://mondaylens.cv` in `.env`, and serve `public/` as the web root. The `.com` domain is not live yet; all canonical URLs use `mondaylens.cv`.
+Point `mondaylens.com` DNS at the server, set `APP_URL=https://mondaylens.com` in `.env`, and serve `public/` as the web root. `mondaylens.cv` remains live as an alias; all canonical URLs use `mondaylens.com`.

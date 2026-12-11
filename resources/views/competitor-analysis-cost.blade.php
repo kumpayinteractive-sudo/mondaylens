@@ -2,7 +2,7 @@
 
 @section('title', 'How Much Does Competitor Analysis Cost? | MondayLens')
 @section('meta_description', 'Competitor analysis costs from $200 a month with MondayLens. Enterprise platforms cost about $30,000 a year. See the full breakdown.')
-@section('canonical', 'https://mondaylens.cv/competitor-analysis-cost/')
+@section('canonical', 'https://mondaylens.com/competitor-analysis-cost/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,13 +14,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Competitor Analysis Cost",
-      "item": "https://mondaylens.cv/competitor-analysis-cost/"
+      "item": "https://mondaylens.com/competitor-analysis-cost/"
     }
   ]
 }

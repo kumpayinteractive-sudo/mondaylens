@@ -2,7 +2,7 @@
 
 @section('title', 'MondayLens | One Short Weekly Competitor Report by Email')
 @section('meta_description', 'MondayLens sends bootstrapped B2B SaaS founders one short weekly competitor report: what changed, why it matters, and 1 to 3 actions to take.')
-@section('canonical', 'https://mondaylens.cv/')
+@section('canonical', 'https://mondaylens.com/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,7 +14,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     }
   ]
 }
@@ -27,7 +27,7 @@
   "provider": {
     "@type": "Organization",
     "name": "MondayLens",
-    "url": "https://mondaylens.cv"
+    "url": "https://mondaylens.com"
   },
   "description": "One short weekly competitor report by email: what changed, why it matters, and 1 to 3 actions to take. 3 to 5 competitors per client. No dashboard. No sales call.",
   "offers": {

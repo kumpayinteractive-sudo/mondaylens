@@ -2,7 +2,7 @@
 
 @section('title', 'MondayLens Privacy Policy: What We Collect and Why')
 @section('meta_description', 'MondayLens privacy policy, in plain words: what we collect, how we use it, and how to ask for deletion.')
-@section('canonical', 'https://mondaylens.cv/privacy-policy/')
+@section('canonical', 'https://mondaylens.com/privacy-policy/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,13 +14,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Privacy Policy",
-      "item": "https://mondaylens.cv/privacy-policy/"
+      "item": "https://mondaylens.com/privacy-policy/"
     }
   ]
 }
@@ -52,7 +52,7 @@
         <p>If this policy changes, we will update this page and the date above.</p>
 
         <h2>Contact</h2>
-        <p>MondayLens. Email: hello@mondaylens.cv. Website: mondaylens.cv.</p>
+        <p>MondayLens. Email: hello@mondaylens.cv. Website: mondaylens.com.</p>
     </section>
 </div>
 @endsection

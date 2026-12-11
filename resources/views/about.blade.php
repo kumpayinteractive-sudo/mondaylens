@@ -2,7 +2,7 @@
 
 @section('title', 'About MondayLens: Weekly Competitor Reports for B2B SaaS')
 @section('meta_description', 'MondayLens is a weekly competitor report by email for bootstrapped B2B SaaS founders: 3 to 5 competitors, human-plus-AI, no dashboard, no sales call.')
-@section('canonical', 'https://mondaylens.cv/about/')
+@section('canonical', 'https://mondaylens.com/about/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,13 +14,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "About",
-      "item": "https://mondaylens.cv/about/"
+      "item": "https://mondaylens.com/about/"
     }
   ]
 }

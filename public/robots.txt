@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mondaylens.cv/sitemap.xml
+Sitemap: https://mondaylens.com/sitemap.xml

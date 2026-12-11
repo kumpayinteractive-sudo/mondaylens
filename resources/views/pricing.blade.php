@@ -2,7 +2,7 @@
 
 @section('title', 'MondayLens Pricing: Weekly Competitor Reports from $200 a Month')
 @section('meta_description', 'MondayLens pricing: from $200 a month, flat monthly, no contract, no seats, no sales call. Free sample report first.')
-@section('canonical', 'https://mondaylens.cv/pricing/')
+@section('canonical', 'https://mondaylens.com/pricing/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,13 +14,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Pricing",
-      "item": "https://mondaylens.cv/pricing/"
+      "item": "https://mondaylens.com/pricing/"
     }
   ]
 }
@@ -33,7 +33,7 @@
   "provider": {
     "@type": "Organization",
     "name": "MondayLens",
-    "url": "https://mondaylens.cv"
+    "url": "https://mondaylens.com"
   },
   "description": "One short weekly competitor report by email: what changed, why it matters, and 1 to 3 actions to take. 3 to 5 competitors per client. No dashboard. No sales call.",
   "offers": {

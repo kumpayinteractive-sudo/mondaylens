@@ -2,7 +2,7 @@
 
 @section('title', 'MondayLens vs Crayon, Klue, ScoutRival and MyIntelBrief')
 @section('meta_description', 'How MondayLens compares to Crayon, Klue, ScoutRival, and MyIntelBrief on price, onboarding, and what you get.')
-@section('canonical', 'https://mondaylens.cv/alternatives/')
+@section('canonical', 'https://mondaylens.com/alternatives/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,13 +14,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Alternatives",
-      "item": "https://mondaylens.cv/alternatives/"
+      "item": "https://mondaylens.com/alternatives/"
     }
   ]
 }

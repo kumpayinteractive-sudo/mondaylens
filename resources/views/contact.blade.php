@@ -2,7 +2,7 @@
 
 @section('title', 'Contact MondayLens: Email Us About Your Weekly Report')
 @section('meta_description', 'Email MondayLens about your weekly competitor report: hello@mondaylens.cv. Tell us your product and competitors.')
-@section('canonical', 'https://mondaylens.cv/contact/')
+@section('canonical', 'https://mondaylens.com/contact/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,13 +14,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Contact",
-      "item": "https://mondaylens.cv/contact/"
+      "item": "https://mondaylens.com/contact/"
     }
   ]
 }

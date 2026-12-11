@@ -13,15 +13,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('title', 'MondayLens')</title>
     <meta name="description" content="@yield('meta_description', 'One short weekly competitor report by email for bootstrapped B2B SaaS founders.')">
-    <link rel="canonical" href="@yield('canonical', 'https://mondaylens.cv/')">
+    <link rel="canonical" href="@yield('canonical', 'https://mondaylens.com/')">
     <meta property="og:title" content="@yield('title', 'MondayLens')">
     <meta property="og:description" content="@yield('meta_description', 'One short weekly competitor report by email for bootstrapped B2B SaaS founders.')">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="@yield('canonical', 'https://mondaylens.cv/')">
+    <meta property="og:url" content="@yield('canonical', 'https://mondaylens.com/')">
     <meta property="og:site_name" content="MondayLens">
-    <meta property="og:image" content="https://mondaylens.cv/og-image.jpg">
+    <meta property="og:image" content="https://mondaylens.com/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://mondaylens.cv/og-image.jpg">
+    <meta name="twitter:image" content="https://mondaylens.com/og-image.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -34,13 +34,13 @@
     {
       "@type": "Organization",
       "name": "MondayLens",
-      "url": "https://mondaylens.cv",
-      "logo": "https://mondaylens.cv/logo.svg"
+      "url": "https://mondaylens.com",
+      "logo": "https://mondaylens.com/logo.svg"
     },
     {
       "@type": "WebSite",
       "name": "MondayLens",
-      "url": "https://mondaylens.cv"
+      "url": "https://mondaylens.com"
     }
   ]
 }
@@ -81,7 +81,7 @@
         <div>
             <strong>MondayLens</strong><br>
             One short weekly competitor report, by email.<br>
-            mondaylens.cv
+            mondaylens.com
         </div>
         <nav aria-label="Footer navigation">
             <a href="/pricing/">Pricing</a>

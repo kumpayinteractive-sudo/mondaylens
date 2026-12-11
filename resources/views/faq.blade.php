@@ -2,7 +2,7 @@
 
 @section('title', 'MondayLens FAQ: Weekly Competitor Report Questions Answered')
 @section('meta_description', 'Frequently asked questions about the MondayLens weekly competitor report: coverage, competitors, cost, and cancellation.')
-@section('canonical', 'https://mondaylens.cv/faq/')
+@section('canonical', 'https://mondaylens.com/faq/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,13 +14,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "FAQ",
-      "item": "https://mondaylens.cv/faq/"
+      "item": "https://mondaylens.com/faq/"
     }
   ]
 }

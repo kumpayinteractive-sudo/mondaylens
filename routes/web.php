@@ -33,18 +33,18 @@ SVG;
 
 Route::get('/sitemap.xml', function () {
     $urls = [
-        ['loc' => 'https://mondaylens.cv/', 'changefreq' => 'weekly', 'priority' => '1.0'],
-        ['loc' => 'https://mondaylens.cv/weekly-competitor-report/', 'changefreq' => 'weekly', 'priority' => '0.9'],
-        ['loc' => 'https://mondaylens.cv/competitor-analysis-services/', 'changefreq' => 'monthly', 'priority' => '0.9'],
-        ['loc' => 'https://mondaylens.cv/competitor-analysis-cost/', 'changefreq' => 'monthly', 'priority' => '0.8'],
-        ['loc' => 'https://mondaylens.cv/competitor-report-template/', 'changefreq' => 'monthly', 'priority' => '0.8'],
-        ['loc' => 'https://mondaylens.cv/sample-report/', 'changefreq' => 'monthly', 'priority' => '0.8'],
-        ['loc' => 'https://mondaylens.cv/pricing/', 'changefreq' => 'monthly', 'priority' => '0.9'],
-        ['loc' => 'https://mondaylens.cv/faq/', 'changefreq' => 'monthly', 'priority' => '0.7'],
-        ['loc' => 'https://mondaylens.cv/alternatives/', 'changefreq' => 'monthly', 'priority' => '0.7'],
-        ['loc' => 'https://mondaylens.cv/privacy-policy/', 'changefreq' => 'yearly', 'priority' => '0.3'],
-        ['loc' => 'https://mondaylens.cv/contact/', 'changefreq' => 'monthly', 'priority' => '0.7'],
-        ['loc' => 'https://mondaylens.cv/about/', 'changefreq' => 'monthly', 'priority' => '0.6'],
+        ['loc' => 'https://mondaylens.com/', 'changefreq' => 'weekly', 'priority' => '1.0'],
+        ['loc' => 'https://mondaylens.com/weekly-competitor-report/', 'changefreq' => 'weekly', 'priority' => '0.9'],
+        ['loc' => 'https://mondaylens.com/competitor-analysis-services/', 'changefreq' => 'monthly', 'priority' => '0.9'],
+        ['loc' => 'https://mondaylens.com/competitor-analysis-cost/', 'changefreq' => 'monthly', 'priority' => '0.8'],
+        ['loc' => 'https://mondaylens.com/competitor-report-template/', 'changefreq' => 'monthly', 'priority' => '0.8'],
+        ['loc' => 'https://mondaylens.com/sample-report/', 'changefreq' => 'monthly', 'priority' => '0.8'],
+        ['loc' => 'https://mondaylens.com/pricing/', 'changefreq' => 'monthly', 'priority' => '0.9'],
+        ['loc' => 'https://mondaylens.com/faq/', 'changefreq' => 'monthly', 'priority' => '0.7'],
+        ['loc' => 'https://mondaylens.com/alternatives/', 'changefreq' => 'monthly', 'priority' => '0.7'],
+        ['loc' => 'https://mondaylens.com/privacy-policy/', 'changefreq' => 'yearly', 'priority' => '0.3'],
+        ['loc' => 'https://mondaylens.com/contact/', 'changefreq' => 'monthly', 'priority' => '0.7'],
+        ['loc' => 'https://mondaylens.com/about/', 'changefreq' => 'monthly', 'priority' => '0.6'],
     ];
 
     $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
@@ -72,25 +72,25 @@ Route::get('/llms.txt', function () {
 
 ## Details
 
-- Website: https://mondaylens.cv/
+- Website: https://mondaylens.com/
 - Service: Weekly competitor report (done-for-you, human-plus-AI)
 - Price: from $200/month, introductory test pricing ($200 to $500/month depending on scope). Flat monthly, no contract, cancel anytime.
 - Free sample report: yes, before you pay anything.
 
 ## Pages
 
-- https://mondaylens.cv/ - Home: one short weekly competitor report by email for bootstrapped B2B SaaS founders.
-- https://mondaylens.cv/weekly-competitor-report/ - What a weekly competitor report is, what it covers, and how much it costs.
-- https://mondaylens.cv/competitor-analysis-services/ - Done-for-you competitor analysis services for B2B SaaS founders.
-- https://mondaylens.cv/competitor-analysis-cost/ - How much competitor analysis costs: enterprise platforms, tools, and MondayLens test pricing.
-- https://mondaylens.cv/competitor-report-template/ - Free competitor report template: the exact structure MondayLens uses.
-- https://mondaylens.cv/sample-report/ - Sample weekly report for a fictional forms tool, Acme Forms.
-- https://mondaylens.cv/pricing/ - MondayLens pricing: from $200 a month, flat monthly, no contract.
-- https://mondaylens.cv/faq/ - Frequently asked questions about the MondayLens weekly report.
-- https://mondaylens.cv/alternatives/ - How MondayLens compares to Crayon, Klue, ScoutRival, and MyIntelBrief.
-- https://mondaylens.cv/privacy-policy/ - MondayLens privacy policy, in plain words.
-- https://mondaylens.cv/contact/ - Contact MondayLens by email: hello@mondaylens.cv.
-- https://mondaylens.cv/about/ - About MondayLens: one short weekly competitor report by email for B2B SaaS founders.
+- https://mondaylens.com/ - Home: one short weekly competitor report by email for bootstrapped B2B SaaS founders.
+- https://mondaylens.com/weekly-competitor-report/ - What a weekly competitor report is, what it covers, and how much it costs.
+- https://mondaylens.com/competitor-analysis-services/ - Done-for-you competitor analysis services for B2B SaaS founders.
+- https://mondaylens.com/competitor-analysis-cost/ - How much competitor analysis costs: enterprise platforms, tools, and MondayLens test pricing.
+- https://mondaylens.com/competitor-report-template/ - Free competitor report template: the exact structure MondayLens uses.
+- https://mondaylens.com/sample-report/ - Sample weekly report for a fictional forms tool, Acme Forms.
+- https://mondaylens.com/pricing/ - MondayLens pricing: from $200 a month, flat monthly, no contract.
+- https://mondaylens.com/faq/ - Frequently asked questions about the MondayLens weekly report.
+- https://mondaylens.com/alternatives/ - How MondayLens compares to Crayon, Klue, ScoutRival, and MyIntelBrief.
+- https://mondaylens.com/privacy-policy/ - MondayLens privacy policy, in plain words.
+- https://mondaylens.com/contact/ - Contact MondayLens by email: hello@mondaylens.cv.
+- https://mondaylens.com/about/ - About MondayLens: one short weekly competitor report by email for B2B SaaS founders.
 
 ## Contact
 

@@ -2,7 +2,7 @@
 
 @section('title', 'Weekly Competitor Report | MondayLens')
 @section('meta_description', 'A weekly competitor report is a short, done-for-you summary of what your rivals changed, why it matters, and what to do next.')
-@section('canonical', 'https://mondaylens.cv/weekly-competitor-report/')
+@section('canonical', 'https://mondaylens.com/weekly-competitor-report/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,13 +14,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Weekly Competitor Report",
-      "item": "https://mondaylens.cv/weekly-competitor-report/"
+      "item": "https://mondaylens.com/weekly-competitor-report/"
     }
   ]
 }

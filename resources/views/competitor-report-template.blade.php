@@ -2,7 +2,7 @@
 
 @section('title', 'Free Competitor Report Template | MondayLens')
 @section('meta_description', 'A free competitor report template: the exact structure MondayLens uses for its weekly report. Copy it and run your own.')
-@section('canonical', 'https://mondaylens.cv/competitor-report-template/')
+@section('canonical', 'https://mondaylens.com/competitor-report-template/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,13 +14,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Competitor Report Template",
-      "item": "https://mondaylens.cv/competitor-report-template/"
+      "item": "https://mondaylens.com/competitor-report-template/"
     }
   ]
 }

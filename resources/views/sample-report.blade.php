@@ -2,7 +2,7 @@
 
 @section('title', 'Sample Weekly Competitor Report | MondayLens')
 @section('meta_description', 'A sample MondayLens weekly report for a fictional forms tool, watched against Typeform and Google Forms. See the format first.')
-@section('canonical', 'https://mondaylens.cv/sample-report/')
+@section('canonical', 'https://mondaylens.com/sample-report/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,13 +14,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Sample Report",
-      "item": "https://mondaylens.cv/sample-report/"
+      "item": "https://mondaylens.com/sample-report/"
     }
   ]
 }

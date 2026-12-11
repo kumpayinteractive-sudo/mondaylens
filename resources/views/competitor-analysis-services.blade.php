@@ -2,7 +2,7 @@
 
 @section('title', 'Competitor Analysis Services | MondayLens')
 @section('meta_description', 'Done-for-you competitor analysis services: MondayLens watches your rivals and reports what changed, every Monday by email.')
-@section('canonical', 'https://mondaylens.cv/competitor-analysis-services/')
+@section('canonical', 'https://mondaylens.com/competitor-analysis-services/')
 
 @section('jsonld')
 <script type="application/ld+json">
@@ -14,13 +14,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://mondaylens.cv/"
+      "item": "https://mondaylens.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Competitor Analysis Services",
-      "item": "https://mondaylens.cv/competitor-analysis-services/"
+      "item": "https://mondaylens.com/competitor-analysis-services/"
     }
   ]
 }
