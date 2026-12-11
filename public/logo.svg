@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="40" viewBox="0 0 240 40">
+  <circle cx="16" cy="20" r="10" fill="none" stroke="#2383E2" stroke-width="3"/>
+  <line x1="23.5" y1="27.5" x2="31" y2="35" stroke="#175A9C" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="13" cy="17" r="3.5" fill="#0EA47A" opacity="0.35"/>
+  <text x="40" y="27" font-family="Inter, sans-serif" font-size="22" font-weight="800" fill="#175A9C">Monday<tspan fill="#2383E2">Lens</tspan></text>
+</svg>
