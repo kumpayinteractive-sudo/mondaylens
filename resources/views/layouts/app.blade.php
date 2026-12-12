@@ -19,13 +19,15 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="@yield('canonical', 'https://mondaylens.com/')">
     <meta property="og:site_name" content="MondayLens">
-    <meta property="og:image" content="https://mondaylens.com/og-image.jpg">
+    <meta property="og:image" content="https://mondaylens.com/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://mondaylens.com/og-image.jpg">
+    <meta name="twitter:image" content="https://mondaylens.com/og-image.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='14' cy='14' r='9' fill='none' stroke='%232383E2' stroke-width='3'/%3E%3Cline x1='21' y1='21' x2='28' y2='28' stroke='%23175A9C' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
     <script type="application/ld+json">
 {
